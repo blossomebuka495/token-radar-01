@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token launch radar</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1>Token launch radar</h1>
+  <p id="meta"></p>
+</header>
+<main>
+  <section class="controls">
+    <label>Filter <input id="filter" type="search" placeholder="name, slug or category"></label>
+    <label><input id="watch-only" type="checkbox"> Watchlist only</label>
+  </section>
+  <table>
+    <thead><tr><th>Rank</th><th>Protocol</th><th>Implied value</th><th>TVL</th><th>7d</th><th>Watchlist</th></tr></thead>
+    <tbody id="board"></tbody>
+  </table>
+  <section id="detail" hidden>
+    <h2 id="detail-name"></h2>
+    <dl id="detail-facts"></dl>
+    <h3>Farm steps</h3>
+    <ol id="detail-steps"></ol>
+    <button id="close" type="button">Close</button>
+  </section>
+  <section class="model">
+    <h2>Model</h2>
+    <p id="model-text"></p>
+  </section>
+</main>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
